@@ -1,0 +1,19 @@
+NightOwl Connect
+Shift Handover: B to C
+
+Pending Tickets
+
+NightOwl Connect
+Shift Handover: B to C
+
+Pending Ticket 1
+Ticket_ID: NO-105
+Priority: P3
+SLA_Due: 12/31/2026 22:00
+Next Diagnostic: Check CPU usage using Task Manager.
+
+Pending Ticket 2
+Ticket_ID: NO-106
+Priority: P2
+SLA_Due: 12/31/2026 07:00
+Next Diagnostic: Check Windows System Event Logs using Event Viewer.

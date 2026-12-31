@@ -1,0 +1,8 @@
+NightOwl Connect – Escalation Report
+
+Ticket ID: NO-102
+Priority: High
+Issue: Computer running slowly
+Action Taken: Checked CPU usage and collected evidence.
+Reason for Escalation: Issue requires further technical investigation.
+Status: Escalated to IT Support Team.

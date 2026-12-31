@@ -1,0 +1,5 @@
+Ticket ID: NO-102
+Company: NightOwl Connect
+Issue: Computer running slowly
+Evidence: High CPU usage observed
+Status: Under investigation
